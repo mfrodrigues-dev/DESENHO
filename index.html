@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171719">
+  <meta name="description" content="Portfólio de ilustração de Maria Fernanda Rodrigues Ferreira. Personagens, fantasia, retratos, criaturas e sketchbook.">
+  <title>Maria Fernanda — Portfólio de Ilustração</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Início">MF<span>.</span></a>
+    <nav>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="nav-cta" href="#trabalhos">Explorar obras <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> PORTFÓLIO DE ILUSTRAÇÃO</p>
+        <h1>Imagens que<br><em>contam histórias.</em></h1>
+        <p class="intro">Personagens, fantasia, retratos e experimentações visuais. Um espaço para reunir traço, imaginação e narrativa.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#trabalhos">Ver trabalhos <span>↘</span></a>
+          <a class="secondary" href="#sobre">Conhecer a artista</a>
+        </div>
+        <div class="hero-meta"><span>ILUSTRAÇÃO</span><span>PERSONAGENS</span><span>SKETCHBOOK</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-frame"><img src="assets/obra-08.jpg" alt="Ilustração de personagem em atmosfera dramática"></div>
+        <span class="frame-note">SELEÇÃO DE TRABALHOS — 2026</span>
+        <span class="hero-stamp">ART<br> &<br> SOUL</span>
+      </div>
+    </section>
+
+    <section class="work-section" id="trabalhos">
+      <div class="section-head">
+        <div><p class="eyebrow">GALERIA / 01—18</p><h2>Trabalhos selecionados</h2></div>
+        <p class="section-note">Uma seleção de estudos e ilustrações em diferentes linguagens, técnicas e atmosferas.</p>
+      </div>
+      <div class="filters" aria-label="Filtrar trabalhos">
+        <button class="filter active" data-filter="Todos">Todos</button>
+        <button class="filter" data-filter="Personagem">Personagens</button>
+        <button class="filter" data-filter="Fantasia">Fantasia</button>
+        <button class="filter" data-filter="Retrato">Retratos</button>
+        <button class="filter" data-filter="Sketchbook">Sketchbook</button>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-mark">MF<span>.</span></div>
+      <div>
+        <p class="eyebrow">02 / SOBRE A ARTISTA</p>
+        <h2>Desenhar é construir<br><em>um universo próprio.</em></h2>
+        <p>Sou Maria Fernanda Rodrigues Ferreira. Minha produção visual passa por personagens, fantasia, retratos, criaturas e estudos de sketchbook. Gosto de explorar expressividade, contraste, textura e composição, preservando a espontaneidade do desenho.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <p class="eyebrow">03 / CONTATO</p>
+      <h2>Vamos conversar<br>sobre <em>ideias e projetos?</em></h2>
+      <p>Para encomendas, colaborações ou contato profissional:</p>
+      <a class="primary" href="mailto:">Entre em contato <span>↗</span></a>
+      <p class="small-note">Adicione seu e-mail e seus links de artista antes de publicar.</p>
+    </section>
+  </main>
+
+  <footer><span>© 2026 MARIA FERNANDA RODRIGUES FERREIRA</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="close" aria-label="Fechar">×</button>
+    <button class="prev" aria-label="Obra anterior">‹</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button class="next" aria-label="Próxima obra">›</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
